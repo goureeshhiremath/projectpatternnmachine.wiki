@@ -1,2 +1,3 @@
-|sl no.|Name|Address|photo|
-|----|----|----|----|
+|Sl no.|Name|Address|hobbies|Photo|
+|----|----|----|----|----|
+|01|Goureesh|Hebbal|Watching Anime|
